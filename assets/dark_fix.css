@@ -1,0 +1,32 @@
+/* Fix dcc components on dark theme */
+.Select-control, .Select-menu-outer, .Select-option, .Select-value-label,
+.Select-placeholder, .Select-input > input, .DateInput_input,
+.DateRangePickerInput, .CalendarDay, .CalendarMonth, .CalendarMonth_caption,
+.DayPicker_weekHeader, .tab, .tab--selected {
+    background-color: #16213e !important;
+    color: #e0e0e0 !important;
+    border-color: #444 !important;
+}
+.Select-option.is-focused { background-color: #0f3460 !important; color: #fff !important; }
+.Select-option.is-selected { background-color: #1a3a6e !important; color: #fff !important; }
+.Select-multi-value__label { background-color: #0f3460 !important; color: #e0e0e0 !important; }
+.Select-multi-value__remove { background-color: #0f3460 !important; color: #aaa !important; }
+.Select-multi-value__remove:hover { background-color: #c0392b !important; color: #fff !important; }
+.DateInput_input__focused { border-color: #4C9BE8 !important; }
+.CalendarDay__selected, .CalendarDay__selected:active, .CalendarDay__selected:hover {
+    background-color: #4C9BE8 !important; border-color: #4C9BE8 !important; color: #fff !important;
+}
+.CalendarDay__selected_span { background-color: #2a5db0 !important; border-color: #2a5db0 !important; }
+.DateRangePickerInput_arrow { color: #e0e0e0 !important; }
+.SingleDatePickerInput__withBorder, .DateRangePickerInput__withBorder { border-color: #444 !important; }
+.DayPickerNavigation_button { background-color: #16213e !important; border-color: #444 !important; }
+.DayPickerNavigation_svg__horizontal { fill: #e0e0e0 !important; }
+.tab { border-color: #444 !important; background-color: #1a1a2e !important; color: #aaa !important; }
+.tab--selected { background-color: #16213e !important; color: #fff !important; border-top-color: #4C9BE8 !important; }
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td,
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+    background-color: #16213e !important; color: #e0e0e0 !important;
+}
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner input {
+    color: #e0e0e0 !important;
+}
